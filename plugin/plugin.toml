@@ -1,0 +1,7 @@
+schema = 1
+id = "quickwrite"
+name = "Quick Write"
+version = "0.1.0"
+description = "Hold a key anywhere in Windows and say what to write; omp researches (read-only) and drafts it. Add Shift for plain dictation."
+icon = "mic"
+window = "window.luau"
